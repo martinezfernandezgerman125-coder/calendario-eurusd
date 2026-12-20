@@ -1000,9 +1000,9 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ultima comprobacion automatica: 19/12/2026
-DTSTART;VALUE=DATE:20261219
-DTSTAMP:20261219T114131Z
+SUMMARY:Ultima comprobacion automatica: 20/12/2026
+DTSTART;VALUE=DATE:20261220
+DTSTAMP:20261220T114916Z
 UID:testigo-ultima-comprobacion@eurusd-calendario
 DESCRIPTION:Si esta fecha lleva 3 o mas dias sin cambiar\, el robot puede 
  haberse roto.
